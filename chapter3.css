@@ -7,17 +7,28 @@ body{
 .fraction {
 display: inline-block;
 text-align: center;
+
 }
 
+.container1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
 .fraction > span {
 display: block;
-font-size: 1.2 em;
+text-align: center;
+
+font-size: 1 em;
 }
 
 .fraction > span:first-child {
 border-bottom: 1px solid white;
 }
-
+.multiply {
+    margin: 0 8px;
+    font-weight: bold;
+  }
 button{
           background-color: black;
           color: yellow;
@@ -27,6 +38,7 @@ button{
 font-size: 14px;
      background-color: black;
      color: white;
+     
 border: 1px solid #ccc;
 border-radius: 5px;
 }
@@ -79,6 +91,7 @@ border-radius: 5px;
       #t1{
           background-color: rgb(124, 119, 104);
           color: black;
+          font-size: 18px;
           border: 3px solid goldenrod;
      }
      .c1{
@@ -92,20 +105,30 @@ border-radius: 5px;
     align-items: center;   
     
 }
+input::placeholder {
+    color:white;
+    font-style: italic;
+    display: flex;
+  }
 #title1{
           font-size: larger;
           font-family: 'Times New Roman', Times, serif;
 }
 
-#PO2,#Co3,#Sne, #Snrn,#Ru2,#Fe2S,#S,#Rb,#Nmoles,#Almoles,#Smole,#Kmole,#Camole,#Cacharge ,#Omole, #Ocharge ,#cc2, #Hc2, #o2 ,#gcfC2H4O2,#Hgc, #Cl,#gcfhg2cl2,#cc1,#hc1,#gcfc5h12 ,#Clc, #Cc ,#bhf, #bc , #hc, #cclf, #gcfc5h12p{
+.B,#CoeCHO1,#CoeCHO,#NOCo,#H10coe,#CoeC4,#CoeC4_1,#OPh,#Scoe,#Almol,#O12,#Ocoe3,#Hcoe2,#Nasub,#Ocoe2,#Nacoe,#Ccoe,#O2co,#H3co,#Cl2Co,#Hcoe1,#Ccoe1,#O2_Co,#Fcoe,#Ocoe1,#C2coe,#Clcoe1,#H2co,#Ocoef,#Hcoef, #Ccoef,#Ocoe,#Hcoe,#Casub,#Osub,#Oamu,#Nsub,#Namu,#Caamu,#num1,#H,#PO2,#Co3,#Sne, #Snrn,#Ru2,#Fe2S,#S,#Rb,#Nmoles,#Almoles,#Smole,#Kmole,#Camole,#Cacharge ,#Omole, #Ocharge ,#cc2, #Hc2, #o2 ,#gcfC2H4O2,#Hgc, #Cl,#gcfhg2cl2,#cc1,#hc1,#gcfc5h12 ,#Clc, #Cc ,#bhf, #bc , #hc, #cclf, #gcfc5h12p{
           width: 35px;
  }
+.C,#CratioN1,#CratioD1,#HratioN1,#HratioD1,#OratioN1,#OratioD1,#molOn1,#dgO,#ngO,#nHmol,#gHd,#gHn,#molCn,#gCd,#gCn2,#OratioD,#OratioN,#HratioN,#HratioD,#CratioD,#CratioN,#Omoln,#gOd,#gOn,#molHn,#dHg,#ngH, #Cgd,#Cmoln,#gCn,#molnO, #moldO,#molN2d,#molN1,#nmolO,#Ogd,#Ogn1,#gNd,#gNn,#mplNn,#H10amu,#dmoleC4FM,#ngC4,#dmoleC4H10FM,#ngC4H10,#dgC4H10FM,#nmolC4H10FM,#dMlC4H10,#nC4H10g,#in725,#Camu,#Camu_1,#Ogn,#molOd,#molOn,#molAl2SO4d,#molAl2So43n,#gAl2So43d,#Oamuph,#Samu ,#Alamu,#Oamu12,#gO,#molHd,#gH2On3,#nmolHn,#dmolH2O,#gH2Od2,#molH2On,#gH2On2,#gH2On,#mldH2O,#LH2O,#MLH2O,#gH2Od,#H2OL,#galH2On,#Hamu2,#O2amu2,#Na2n,#Na2Od,#O2amu,#Oamu1,#Naamu1,#Naamu,#HC2H3O2FM1,#O2FM1,#H3,#H_1, #H2Oatoms1,#C ,#O2_1,#Cl2amu,#Cl4n,#C2Cl4F4d,#F2,#Clamu1,#C2amu,#H2Og1,#H2Omold1,#H2Oatomsd1,#H2Omoln1,#C13H18O2molec,#O1,#H2,#C13H18O2mold,#C13H18O2gn,#C13H18O2moln,#C13H18O2mgd,#denmg,#C13H18O2mgn,#O2,#H18,#C13,#numg,#deng,#demole2,#moleculesnum,#molenum,#Oamu,#C9,#O4,#H8,#Namu,#Caamu{
+    width:60px;
+ } 
 
-#Ag3Np,#Co3PO2p, #SnCl32p,#Li2Cr2O7p,#Ru2Op,#Fe2Sp, #Rb2Bp,#CaBr2p,#AlNmolesp,#KSmolep,#CaOpres,#c2h4o2p,#gcfC2H4O2p,#HgClp, #gcfhg2cl2p,#resbh, #rcclf, #resbh3, #ccl4p{
+.A,#FMC2H3OP,#C2H3OFMp,#HC2H3O2PMp,#btnNO,#molOp,#molNp,#C4H10p2,#C4H10p, #C4p,#Al2SO43p,#O12p,#GAl2SO43p  ,#H2Omlp, #GramsHp,#GramsHp,#O2FMp,#Na2OPMp,#Na2FMp,#Na2OFmp,#HC2H3O2p,#C2Cl4F2MPp,#C2Cl4F2FMp,#Cl2FMp,#C13H18O2FM2p,#C9H8O4p1,#C9H8O4P0,#CaNO32p,#HCl4p,#HFname, #N2O5namingp,#Ag3Np,#Co3PO2p, #SnCl32p,#Li2Cr2O7p,#Ru2Op,#Fe2Sp, #Rb2Bp,#CaBr2p,#AlNmolesp,#KSmolep,#CaOpres,#c2h4o2p,#gcfC2H4O2p,#HgClp, #gcfhg2cl2p,#resbh, #rcclf, #resbh3, #ccl4p{
           width: fit-content;
           background-color: black;
           color: yellow;
           padding: 4px;
+          line-height: 2;
+        
         border-color: aliceblue;    
  }
  .container {
@@ -120,3 +143,15 @@ border-radius: 5px;
 #ClO32,#Li2Cr2O7{
     width: 120px;
 }
+
+
+@media (max-width: 600px) {
+    .container {
+      flex-direction: column;
+    }
+  }
+
+  .K,#balanceOP4btnP,#balancingOP4,#balanceHP4btnspan,#balanceHP4btnP,#balancingHP4,#CO2coeP4btnspan,#CO2coeP4btnP,#BalanceP3btnspan,#problem320,#MoletableP3,#P1balanceP{
+    display: none; /* hidden at first */
+    margin-top: 20px;
+  }
